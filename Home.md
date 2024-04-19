@@ -10,5 +10,6 @@ Welcome to the Chocapic13-Shaders_Chinese-translation wiki!
 | Rayleigh scattering | 瑞利散射 |  |
 | Render | 彩現 |  |
 | Resolution | 解析度 |  |
+| Shader | 著色器 |  |
 | Speed | 速率 | 純量 |
 | Velocity | 速度 | 向量 |
